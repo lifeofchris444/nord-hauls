@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import Image from "next/image"
 
 const AFFILIATE_LINK = "https://linkthem.net/?offer_id=4632&aff_id=26188"
 
@@ -32,14 +31,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox in time for Black Friday.",
+    d: "Delivered straight to your inbox in time for Cyber Monday.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Black Friday Shoes & Handbags",
+    t: "Cyber Monday Shoes & Handbags",
     d: "Designer boots, sneakers, and handbags at their lowest prices.",
     icon: "M6 8h12l1 12H5L6 8z M9 8V6a3 3 0 016 0v2",
   },
@@ -279,7 +278,7 @@ export default function NordstromRewardLander() {
               {"The Nordstrom Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Black Friday shoes, cozy coats, and
+              Discover how shoppers are unlocking hidden discount codes on Cyber Monday shoes, cozy coats, and
               Christmas gifts this holiday season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
@@ -292,13 +291,13 @@ export default function NordstromRewardLander() {
                       className="block w-9 h-9 rounded-full border-2 border-white/60 overflow-hidden shrink-0"
                       style={{ backgroundColor: "#3E3E46" }}
                     >
-                      <Image
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
                         src={a.src}
                         alt={a.alt}
-                        width={160}
-                        height={160}
-                        priority
-                        className="w-full h-full object-cover"
+                        width={36}
+                        height={36}
+                        className="w-full h-full object-cover text-transparent"
                       />
                     </span>
                   ))}
@@ -480,7 +479,7 @@ export default function NordstromRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code before Black Friday. Your holiday
+              Join thousands of shoppers who have already claimed their discount code before Cyber Monday. Your holiday
               savings are just a few clicks away.
             </p>
           </div>

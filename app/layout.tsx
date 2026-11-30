@@ -13,7 +13,7 @@ const SITE_URL = "https://www.nordstromdiscounts.com"
 const SITE_NAME = "Nordstrom Discounts"
 const TITLE = "The Nordstrom Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Black Friday shoes, cozy coats, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Cyber Monday shoes, cozy coats, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     "Nordstrom promo code",
     "Nordstrom discounts",
     "Nordstrom deals",
-    "Nordstrom Black Friday deals",
-    "Nordstrom Black Friday sale",
+    "Nordstrom Cyber Monday deals",
+    "Nordstrom Cyber Monday sale",
     "Nordstrom Christmas gifts",
     "Nordstrom holiday sale",
     "Nordstrom shoe deals",
     "Nordstrom beauty gift sets",
-    "Black Friday handbag deals",
+    "Cyber Monday handbag deals",
     "stocking stuffers and accessories",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
@@ -62,8 +62,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.jpg",
-        width: 1024,
-        height: 1024,
+        width: 1408,
+        height: 768,
         alt: "A black leather handbag, camel wool coat, suede boots, perfume and a cashmere scarf beside red-ribboned gift boxes with pine sprigs and warm string lights on a charcoal background",
       },
     ],
