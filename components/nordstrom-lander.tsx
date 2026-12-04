@@ -31,14 +31,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox in time for Cyber Monday.",
+    d: "Delivered straight to your inbox in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Cyber Monday Shoes & Handbags",
+    t: "Shoes & Handbags",
     d: "Designer boots, sneakers, and handbags at their lowest prices.",
     icon: "M6 8h12l1 12H5L6 8z M9 8V6a3 3 0 016 0v2",
   },
@@ -48,7 +48,7 @@ const CATEGORIES = [
     icon: "M9 4L4 7l2 3 2-1v11h8V9l2 1 2-3-5-3a3 3 0 01-6 0z",
   },
   {
-    t: "Christmas Gifts & Beauty Sets",
+    t: "Gifts & Beauty Sets",
     d: "Fragrance, skincare gift sets, and cozy pajamas for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
@@ -278,8 +278,8 @@ export default function NordstromRewardLander() {
               {"The Nordstrom Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Cyber Monday shoes, cozy coats, and
-              Christmas gifts this holiday season.
+              Discover how shoppers are unlocking hidden discount codes on shoes, cozy coats, and
+              Christmas gifts this season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -479,7 +479,7 @@ export default function NordstromRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code before Cyber Monday. Your holiday
+              Join thousands of shoppers who have already claimed their discount code before Christmas. Your holiday
               savings are just a few clicks away.
             </p>
           </div>
